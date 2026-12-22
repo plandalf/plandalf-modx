@@ -32,6 +32,10 @@ By default, on HTML pages containing these elements the visitor's browser loads 
 
 The setup guide with screenshots is at [plandalf.com/docs/websites/modx](https://plandalf.com/docs/websites/modx).
 
+## Test before you sell
+
+Test needs your site's address in Plandalf under **Settings → Advanced → Test domains**, and a Stripe test account. Without both, buyers get a live checkout even when the mode is Test. Look for the yellow **Test mode** strip before you pay with a test card. See [Test mode](https://plandalf.com/docs/get-started/test-mode).
+
 ## Development
 
 Run `php tests/run.php`. Build with PHP 8.3 and a local MODX 2.8 installation using `php build.php /absolute/path/to/modx`. This writes the transport archive in the project root and in the build site's packages directory. Use a disposable build site. With the installed local fixtures, run `./sandbox.sh 3` or `./sandbox.sh 2` and open http://127.0.0.1:18692/ or /?id=2 for the plain page. The fixtures and their database are local only.
